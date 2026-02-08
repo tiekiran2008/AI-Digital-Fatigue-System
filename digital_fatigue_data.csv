@@ -1,0 +1,6 @@
+date,screen_time_minutes,break_time_minutes,focus_level,tiredness_level
+2026-01-01,300,40,4,2
+2026-01-02,420,20,3,4
+2026-01-03,360,30,4,3
+2026-01-04,480,15,2,5
+2026-01-05,270,45,5,2
